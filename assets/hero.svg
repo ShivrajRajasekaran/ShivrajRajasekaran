@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="318" viewBox="0 0 1000 318" role="img" aria-labelledby="title desc">
+  <title id="title">Shivraj R — enterprise systems, artificial intelligence and software engineering</title>
+  <desc id="desc">A dark terminal window with a luminous cyan circuit grid and green mainframe command prompt. Class of 2027, Chennai, India.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#09151e"/><stop offset="1" stop-color="#0b101f"/></linearGradient>
+    <linearGradient id="ac" x2="1" y2="0"><stop stop-color="#69f5bb"/><stop offset=".55" stop-color="#4cd4ef"/><stop offset="1" stop-color="#9a80ff"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#18b8c9" stop-opacity=".13"/><stop offset="1" stop-color="#18b8c9" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#5c9ba4" stroke-opacity=".11"/></pattern>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 0H4" stroke="#b0ffee" stroke-opacity=".055"/></pattern>
+  </defs>
+  <rect x="1" y="1" width="998" height="316" rx="18" fill="url(#bg)" stroke="#294759" stroke-width="2"/>
+  <rect x="2" y="50" width="996" height="266" rx="16" fill="url(#grid)"/>
+  <ellipse cx="824" cy="180" rx="300" ry="170" fill="url(#glow)"/>
+  <path d="M2 50H998" stroke="#294759"/>
+  <circle cx="25" cy="25" r="5" fill="#f28d85"/><circle cx="43" cy="25" r="5" fill="#f1ca7b"/><circle cx="61" cy="25" r="5" fill="#69f5bb"/>
+  <text x="86" y="30" fill="#9eafbc" font-family="Consolas,monospace" font-size="13">shivraj@z-workspace:~</text>
+  <circle cx="851" cy="25" r="4" fill="#69f5bb"/><text x="864" y="30" fill="#b2c8ca" font-family="Consolas,monospace" font-size="12">PROFILE ONLINE</text>
+  <g font-family="Consolas,monospace">
+    <text x="42" y="87" font-size="15" fill="#69f5bb">$ whoami</text>
+    <text x="42" y="154" font-family="Arial,sans-serif" font-weight="800" font-size="62" letter-spacing="2" fill="#eaf9ff">SHIVRAJ R</text>
+    <rect x="43" y="170" width="490" height="3" rx="1.5" fill="url(#ac)"/>
+    <text x="43" y="205" font-size="17" fill="#65e4e7">SOFTWARE ENGINEERING  /  AI SYSTEMS  /  IBM Z</text>
+    <text x="43" y="233" font-size="15" fill="#adbfcc">Build systems that show their proof.</text>
+    <text x="43" y="276" font-size="14" fill="#8dabb9">B.E. CSE (IoT)  |  CLASS OF 2027  |  CHENNAI, INDIA</text>
+    <rect x="43" y="285" width="12" height="17" fill="#69f5bb" opacity=".9"/>
+  </g>
+  <g transform="translate(648 80)">
+    <rect width="314" height="206" rx="12" fill="#0a1725" stroke="#33536a"/>
+    <rect x="12" y="12" width="290" height="182" rx="7" fill="url(#scan)" stroke="#163747"/>
+    <path d="M20 49H294M20 94H294M20 139H294" stroke="#25404d"/>
+    <text x="24" y="32" fill="#8aabc0" font-family="Consolas,monospace" font-size="12" letter-spacing="1.5">PROFILE / SIGNALS</text>
+    <g font-family="Consolas,monospace" font-size="14">
+      <text x="24" y="76" fill="#69f5bb">[+] IBM Z Student Ambassador</text>
+      <text x="24" y="121" fill="#4cd4ef">[+] Enterprise modernization</text>
+      <text x="24" y="166" fill="#b8a7ff">[+] Applied AI &amp; security</text>
+    </g>
+  </g>
+  <path d="M624 59v22h-26v42M974 61h-13v12M974 301h-31v-8M614 294h-16v-28" fill="none" stroke="#55ced9" stroke-opacity=".5"/>
+  <circle cx="598" cy="123" r="3" fill="#69f5bb"/><circle cx="598" cy="266" r="3" fill="#4cd4ef"/>
+</svg>
